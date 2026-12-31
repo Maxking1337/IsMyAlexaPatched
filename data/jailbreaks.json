@@ -1,0 +1,312 @@
+{
+  "metadata": {
+    "schemaVersion": 1,
+    "lastUpdated": "2026-12-31",
+    "jailbreakCount": 20,
+    "sources": [
+      "https://ftvdb.com/echo/firmware/",
+      "https://github.com/Gamer92000/echo-dot-assist",
+      "https://github.com/HuskerMinion/techo5-dot",
+      "https://github.com/HuskerMinion/techo5",
+      "https://pypi.org/project/firebreak/"
+    ]
+  },
+  "jailbreaks": {
+    "firebreak_biscuit": {
+      "id": "firebreak_biscuit",
+      "name": "firebreak (amonet-biscuit)",
+      "project": "firebreak",
+      "github": "https://github.com/bboe/firebreak",
+      "pypi": "https://pypi.org/project/firebreak/",
+      "related": [
+        {
+          "name": "echo-dot-assist",
+          "github": "https://github.com/Gamer92000/echo-dot-assist"
+        },
+        {
+          "name": "techo5-dot",
+          "github": "https://github.com/HuskerMinion/techo5-dot"
+        }
+      ],
+      "summary": "Unlocks and roots Echo Dot 2nd Gen via amonet-biscuit (Fire OS 5 or 6)."
+    },
+    "firebreak_radar": {
+      "id": "firebreak_radar",
+      "name": "firebreak (amonet-radar)",
+      "project": "firebreak",
+      "github": "https://github.com/bboe/firebreak",
+      "pypi": "https://pypi.org/project/firebreak/",
+      "related": [
+        {
+          "name": "echo-dot-assist",
+          "github": "https://github.com/Gamer92000/echo-dot-assist"
+        },
+        {
+          "name": "techo5-dot",
+          "github": "https://github.com/HuskerMinion/techo5-dot"
+        }
+      ],
+      "summary": "Unlocks and roots Echo 2nd Gen via amonet-radar (Fire OS 6)."
+    },
+    "firebreak_donut": {
+      "id": "firebreak_donut",
+      "name": "firebreak (kamakiri-donut)",
+      "project": "firebreak",
+      "github": "https://github.com/bboe/firebreak",
+      "pypi": "https://pypi.org/project/firebreak/",
+      "related": [
+        {
+          "name": "echo-dot-assist",
+          "github": "https://github.com/Gamer92000/echo-dot-assist"
+        },
+        {
+          "name": "techo5-dot",
+          "github": "https://github.com/HuskerMinion/techo5-dot"
+        }
+      ],
+      "summary": "Unlocks and roots Echo Dot 3rd Gen (2018) via kamakiri-donut BootROM exploit."
+    },
+    "firebreak_cupcake": {
+      "id": "firebreak_cupcake",
+      "name": "firebreak (kamakiri-cupcake)",
+      "project": "firebreak",
+      "github": "https://github.com/bboe/firebreak",
+      "pypi": "https://pypi.org/project/firebreak/",
+      "related": [
+        {
+          "name": "echo-dot-assist",
+          "github": "https://github.com/Gamer92000/echo-dot-assist"
+        },
+        {
+          "name": "techo5-dot",
+          "github": "https://github.com/HuskerMinion/techo5-dot"
+        }
+      ],
+      "summary": "Unlocks and roots Echo Input via kamakiri-cupcake BootROM exploit."
+    },
+    "firebreak_rook": {
+      "id": "firebreak_rook",
+      "name": "firebreak (amonet-rook)",
+      "project": "firebreak",
+      "github": "https://github.com/bboe/firebreak",
+      "pypi": "https://pypi.org/project/firebreak/",
+      "related": [
+        {
+          "name": "techo5",
+          "github": "https://github.com/HuskerMinion/techo5"
+        }
+      ],
+      "summary": "Unlocks and roots Echo Spot 1st Gen via amonet-rook (Fire OS 5)."
+    },
+    "firebreak_cronos": {
+      "id": "firebreak_cronos",
+      "name": "firebreak (amonet-cronos)",
+      "project": "firebreak",
+      "github": "https://github.com/bboe/firebreak",
+      "pypi": "https://pypi.org/project/firebreak/",
+      "related": [
+        {
+          "name": "echo-dot-assist",
+          "github": "https://github.com/Gamer92000/echo-dot-assist"
+        },
+        {
+          "name": "techo5",
+          "github": "https://github.com/HuskerMinion/techo5"
+        }
+      ],
+      "summary": "Unlocks and roots Echo Show 5 2nd Gen via amonet-cronos v2.0.2 (build 8848 patched)."
+    },
+    "firebreak_sapphire": {
+      "id": "firebreak_sapphire",
+      "name": "firebreak (kamakiri-sapphire)",
+      "project": "firebreak",
+      "github": "https://github.com/bboe/firebreak",
+      "pypi": "https://pypi.org/project/firebreak/",
+      "related": [],
+      "summary": "Unlocks and roots Echo Link via kamakiri-sapphire BootROM exploit."
+    },
+    "gamer_firebreak_cannoli": {
+      "id": "gamer_firebreak_cannoli",
+      "name": "gamer-firebreak (cannoli)",
+      "project": "gamer-firebreak",
+      "github": "https://github.com/Gamer92000/gamer-firebreak",
+      "pypi": null,
+      "related": [
+        {
+          "name": "echo-dot-assist",
+          "github": "https://github.com/Gamer92000/echo-dot-assist"
+        },
+        {
+          "name": "techo5-dot",
+          "github": "https://github.com/HuskerMinion/techo5-dot"
+        }
+      ],
+      "summary": "Unlocks Echo Dot 5th Gen via soldered USB bootloader access (requires 8349/8888 or upgrade)."
+    },
+    "gamer_firebreak_cheesecake": {
+      "id": "gamer_firebreak_cheesecake",
+      "name": "gamer-firebreak (cheesecake)",
+      "project": "gamer-firebreak",
+      "github": "https://github.com/Gamer92000/gamer-firebreak",
+      "pypi": null,
+      "related": [
+        {
+          "name": "echo-dot-assist",
+          "github": "https://github.com/Gamer92000/echo-dot-assist"
+        },
+        {
+          "name": "techo5-dot",
+          "github": "https://github.com/HuskerMinion/techo5-dot"
+        }
+      ],
+      "summary": "Experimental unlock for Echo Dot 5th Gen with Clock via soldered USB bootloader access."
+    },
+    "gamer_firebreak_brownie": {
+      "id": "gamer_firebreak_brownie",
+      "name": "gamer-firebreak (brownie)",
+      "project": "gamer-firebreak",
+      "github": "https://github.com/Gamer92000/gamer-firebreak",
+      "pypi": null,
+      "related": [
+        {
+          "name": "echo-dot-assist",
+          "github": "https://github.com/Gamer92000/echo-dot-assist"
+        },
+        {
+          "name": "techo5-dot",
+          "github": "https://github.com/HuskerMinion/techo5-dot"
+        }
+      ],
+      "summary": "Unlocks Echo Dot 4th Gen via soldered USB bootloader access."
+    },
+    "gamer_firebreak_laser": {
+      "id": "gamer_firebreak_laser",
+      "name": "gamer-firebreak (laser)",
+      "project": "gamer-firebreak",
+      "github": "https://github.com/Gamer92000/gamer-firebreak",
+      "pypi": null,
+      "related": [
+        {
+          "name": "echo-dot-assist",
+          "github": "https://github.com/Gamer92000/echo-dot-assist"
+        },
+        {
+          "name": "techo5-dot",
+          "github": "https://github.com/HuskerMinion/techo5-dot"
+        }
+      ],
+      "summary": "Unlocks Echo 4th Gen via soldered USB preloader access."
+    },
+    "techo5_checkers": {
+      "id": "techo5_checkers",
+      "name": "echo-dot-assist / TECHO5 (amonet-checkers)",
+      "project": "echo-dot-assist",
+      "github": "https://github.com/Gamer92000/echo-dot-assist",
+      "pypi": null,
+      "related": [
+        {
+          "name": "techo5",
+          "github": "https://github.com/HuskerMinion/techo5"
+        }
+      ],
+      "summary": "Uses amonet-checkers v2.0.1 unlock (build 8848 ships patched 2026-04-15 bootloader)."
+    },
+    "techo5_crown": {
+      "id": "techo5_crown",
+      "name": "firebreak / echo-dot-assist (amonet-crown)",
+      "project": "echo-dot-assist",
+      "github": "https://github.com/Gamer92000/echo-dot-assist",
+      "pypi": "https://pypi.org/project/firebreak/",
+      "related": [
+        {
+          "name": "firebreak",
+          "github": "https://github.com/bboe/firebreak"
+        },
+        {
+          "name": "techo5",
+          "github": "https://github.com/HuskerMinion/techo5"
+        }
+      ],
+      "summary": "Uses amonet-crown v2.0.1 unlock (builds 8848 and newer ship patched 2026-04-15 bootloader)."
+    },
+    "techo5_athena": {
+      "id": "techo5_athena",
+      "name": "TECHO5 / echo-dot-assist (saiyaku-athena)",
+      "project": "techo5",
+      "github": "https://github.com/HuskerMinion/techo5",
+      "pypi": null,
+      "related": [
+        {
+          "name": "echo-dot-assist",
+          "github": "https://github.com/Gamer92000/echo-dot-assist"
+        }
+      ],
+      "summary": "Uses saiyaku-athena exploit; confirmed on specific Fire OS 7 builds (5131, 7080, 7082, 7806, 7809)."
+    },
+    "echo_mt8167_crumpet": {
+      "id": "echo_mt8167_crumpet",
+      "name": "echo-mt8167-installer / TECHO5 Dot (crumpet)",
+      "project": "echo-mt8167-installer",
+      "github": "https://github.com/Devily0204/echo-mt8167-installer",
+      "pypi": null,
+      "related": [
+        {
+          "name": "techo5-dot",
+          "github": "https://github.com/HuskerMinion/techo5-dot"
+        }
+      ],
+      "summary": "RAM recovery and bootchain unlock for Echo Dot 3rd Gen Refresh (NS6548/3252 to NS65751/8888)."
+    },
+    "echo_mt8167_doebrite": {
+      "id": "echo_mt8167_doebrite",
+      "name": "echo-mt8167-installer (doebrite)",
+      "project": "echo-mt8167-installer",
+      "github": "https://github.com/Devily0204/echo-mt8167-installer",
+      "pypi": null,
+      "related": [],
+      "summary": "RAM recovery and bootchain unlock for Echo Dot 3rd Gen with Clock (NS6561/4955N, NS6573/6562-NS65751/8888)."
+    },
+    "echo_plus_2_unlock": {
+      "id": "echo_plus_2_unlock",
+      "name": "echo-plus-2-unlock / TECHO5 Dot (lidar)",
+      "project": "echo-plus-2-unlock",
+      "github": "https://github.com/davidwatters/echo-plus-2-unlock",
+      "pypi": null,
+      "related": [
+        {
+          "name": "techo5-dot",
+          "github": "https://github.com/HuskerMinion/techo5-dot"
+        }
+      ],
+      "summary": "Experimental BootROM unlock for Echo Plus 2nd Gen via soldered test points."
+    },
+    "techo5_ganache": {
+      "id": "techo5_ganache",
+      "name": "TECHO5 Dot (ganache)",
+      "project": "techo5-dot",
+      "github": "https://github.com/HuskerMinion/techo5-dot",
+      "pypi": null,
+      "related": [],
+      "summary": "Installs TECHO5 on Echo Dot 4th Gen with Clock via soldered USB pads (some LED chips unconfirmed)."
+    },
+    "techo5_churro": {
+      "id": "techo5_churro",
+      "name": "TECHO5 Dot (churro)",
+      "project": "techo5-dot",
+      "github": "https://github.com/HuskerMinion/techo5-dot",
+      "pypi": null,
+      "related": [],
+      "summary": "Experimental Linux 6.18 install on Echo Pop (updated builds need --flash-boot; Macronix flash unsupported)."
+    },
+    "echo1_debug_pads": {
+      "id": "echo1_debug_pads",
+      "name": "Echo Gen 1 Hardware Debug Pads",
+      "project": "reversec-advisory",
+      "github": null,
+      "url": "https://reversec.com/labs/advisories/2017/08/amazon-echo-rooting",
+      "pypi": null,
+      "related": [],
+      "summary": "Hardware SD-boot exploit via base debug pads on 2015/2016 PCBs; patched in hardware on 2017 revisions."
+    }
+  }
+}

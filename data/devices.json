@@ -1,0 +1,642 @@
+{
+  "metadata": {
+    "schemaVersion": 1,
+    "lastUpdated": "2026-12-31",
+    "deviceCount": 42,
+    "sources": [
+      "https://ftvdb.com/echo/firmware/",
+      "https://github.com/Gamer92000/echo-dot-assist",
+      "https://github.com/HuskerMinion/techo5-dot",
+      "https://github.com/HuskerMinion/techo5",
+      "https://pypi.org/project/firebreak/"
+    ]
+  },
+  "devices": {
+    "dot2": {
+      "id": "dot2",
+      "name": "Echo Dot Gen 2 (2016)",
+      "codename": "biscuit",
+      "package": "com.amazon.biscuit.android.os",
+      "primaryModel": "RS03QR",
+      "models": [
+        "RS03QR",
+        "AEOBC"
+      ],
+      "osFamily": "Fire OS 5 / 6",
+      "jailbreakId": "firebreak_biscuit",
+      "defaultStatus": "unknown",
+      "notes": "Micro-USB unlock via firebreak / amonet-biscuit."
+    },
+    "dot3_2018": {
+      "id": "dot3_2018",
+      "name": "Echo Dot Gen 3 (2018)",
+      "codename": "donut",
+      "package": "com.amazon.donut.android.os",
+      "primaryModel": "D9N29T",
+      "models": [
+        "D9N29T",
+        "AEODN"
+      ],
+      "osFamily": "Fire OS 6",
+      "jailbreakId": "firebreak_donut",
+      "defaultStatus": "unknown",
+      "notes": "BootROM unlock via kamakiri-donut (action button at power-on; USB test pads or pogo pins)."
+    },
+    "dot3_2019": {
+      "id": "dot3_2019",
+      "name": "Echo Dot Gen 3 Refresh (2019)",
+      "codename": "crumpet",
+      "package": "com.amazon.crumpet.android.os",
+      "primaryModel": "C78MP8",
+      "models": [
+        "C78MP8",
+        "AEOCP"
+      ],
+      "osFamily": "Fire OS 6",
+      "jailbreakId": "echo_mt8167_crumpet",
+      "defaultStatus": "unknown",
+      "notes": "Raw-NAND board; unlocked via echo-mt8167-installer on qualified builds NS6548/3252 to NS65751/8888."
+    },
+    "dot3_clock": {
+      "id": "dot3_clock",
+      "name": "Echo Dot Gen 3 with Clock (2019)",
+      "codename": "doebrite",
+      "package": "com.amazon.doebrite.android.os",
+      "primaryModel": "36EBT3",
+      "models": [
+        "36EBT3",
+        "AEODB"
+      ],
+      "osFamily": "Fire OS 6",
+      "jailbreakId": "echo_mt8167_doebrite",
+      "defaultStatus": "unknown",
+      "notes": "Unlocked via echo-mt8167-installer on qualified builds (NS6561/4955N, NS6573/6562 to NS65751/8888). Not supported by TECHO5."
+    },
+    "dot4": {
+      "id": "dot4",
+      "name": "Echo Dot Gen 4 (2020)",
+      "codename": "brownie",
+      "package": "com.amazon.brownie.android.os",
+      "primaryModel": "B7W64E",
+      "models": [
+        "B7W64E",
+        "AEOBN"
+      ],
+      "osFamily": "Fire OS 6",
+      "jailbreakId": "gamer_firebreak_brownie",
+      "defaultStatus": "unknown",
+      "notes": "Also covers Echo Dot Kids Edition Gen 4 (B7W64E). Requires USB test pads (tape over 12V pad TM91)."
+    },
+    "dot4_clock": {
+      "id": "dot4_clock",
+      "name": "Echo Dot Gen 4 with Clock (2020)",
+      "codename": "ganache",
+      "package": "com.amazon.ganache.android.os",
+      "primaryModel": "B7W644",
+      "models": [
+        "B7W644",
+        "AEOGN"
+      ],
+      "osFamily": "Fire OS 6",
+      "jailbreakId": "techo5_ganache",
+      "defaultStatus": "unknown",
+      "notes": "Requires USB test pads (tape over 12V pad TM91). LED clock confirmed on TI LP5036 boards."
+    },
+    "dot5": {
+      "id": "dot5",
+      "name": "Echo Dot Gen 5 (2022)",
+      "codename": "cannoli",
+      "package": "com.amazon.cannoli.android.os",
+      "primaryModel": "C2N6L4",
+      "models": [
+        "C2N6L4",
+        "AEOCA"
+      ],
+      "osFamily": "Fire OS 6",
+      "jailbreakId": "gamer_firebreak_cannoli",
+      "defaultStatus": "unknown",
+      "notes": "Requires USB test pads. Builds older than 8149 need a one-way eFuse upgrade to 8349."
+    },
+    "dot5_clock": {
+      "id": "dot5_clock",
+      "name": "Echo Dot Gen 5 with Clock (2022)",
+      "codename": "cheesecake",
+      "package": "com.amazon.cheesecake.android.os",
+      "primaryModel": "C4E8S3",
+      "models": [
+        "C4E8S3",
+        "AEOCZ"
+      ],
+      "osFamily": "Fire OS 6",
+      "jailbreakId": "gamer_firebreak_cheesecake",
+      "defaultStatus": "experimental",
+      "notes": "Experimental support; tested on very few units via gamer-firebreak and TECHO5 Dot."
+    },
+    "dot_max": {
+      "id": "dot_max",
+      "name": "Echo Dot Max Gen 1 (2025)",
+      "codename": "macaroon",
+      "package": "com.amazon.macaroon.kepler.os",
+      "primaryModel": "MA49CA",
+      "models": [
+        "MA49CA",
+        "AEOMC"
+      ],
+      "osFamily": "Vega OS",
+      "jailbreakId": null,
+      "defaultStatus": "unknown",
+      "notes": "Runs Vega OS. No known public exploit or jailbreak."
+    },
+    "echo1": {
+      "id": "echo1",
+      "name": "Echo Gen 1 (2015/2016)",
+      "codename": "echo1",
+      "package": null,
+      "primaryModel": "SK705DI",
+      "models": [
+        "SK705DI"
+      ],
+      "osFamily": "Custom Linux (TI)",
+      "jailbreakId": "echo1_debug_pads",
+      "defaultStatus": "experimental",
+      "notes": "2015/2016 hardware revisions are exploitable via base debug pads; 2017 PCB revisions patched the debug pads in hardware."
+    },
+    "echo2": {
+      "id": "echo2",
+      "name": "Echo Gen 2 (2017)",
+      "codename": "radar",
+      "package": "com.amazon.radar.android.os",
+      "primaryModel": "XC56PY",
+      "models": [
+        "XC56PY",
+        "AEORD"
+      ],
+      "osFamily": "Fire OS 5 / 6",
+      "jailbreakId": "firebreak_radar",
+      "defaultStatus": "unknown",
+      "notes": "Unlocked via firebreak / amonet-radar (TECHO5 requires soldered internal USB)."
+    },
+    "echo3": {
+      "id": "echo3",
+      "name": "Echo Gen 3 (2019)",
+      "codename": "pascal",
+      "package": "com.amazon.pascal.android.os",
+      "primaryModel": "R9P2A5",
+      "models": [
+        "R9P2A5",
+        "AEOPC"
+      ],
+      "osFamily": "Fire OS 6",
+      "jailbreakId": null,
+      "defaultStatus": "unknown",
+      "notes": "No known public exploit yet."
+    },
+    "echo4": {
+      "id": "echo4",
+      "name": "Echo Gen 4 (2020)",
+      "codename": "laser",
+      "package": "com.amazon.laser.android.os",
+      "primaryModel": "L4S3RE",
+      "models": [
+        "L4S3RE",
+        "AEOLS"
+      ],
+      "osFamily": "Fire OS 6",
+      "jailbreakId": "gamer_firebreak_laser",
+      "defaultStatus": "unknown",
+      "notes": "Unlocked via gamer-firebreak preloader USB loader (tested on 8349 and 8888)."
+    },
+    "show1": {
+      "id": "show1",
+      "name": "Echo Show Gen 1 (2017)",
+      "codename": "knight",
+      "package": "com.amazon.knight.android.os",
+      "primaryModel": "MW46WB",
+      "models": [
+        "MW46WB",
+        "AEOKN"
+      ],
+      "osFamily": "Fire OS 5",
+      "jailbreakId": null,
+      "defaultStatus": "unknown",
+      "notes": "No known public exploit yet."
+    },
+    "show2": {
+      "id": "show2",
+      "name": "Echo Show Gen 2 (2018)",
+      "codename": "bishop",
+      "package": "com.amazon.bishop.android.os",
+      "primaryModel": "DW84JL",
+      "models": [
+        "DW84JL",
+        "AEOBP"
+      ],
+      "osFamily": "Fire OS 5",
+      "jailbreakId": null,
+      "defaultStatus": "unknown",
+      "notes": "Intel-based Echo Show. No known public exploit yet."
+    },
+    "show5_gen1": {
+      "id": "show5_gen1",
+      "name": "Echo Show 5 Gen 1 (2019)",
+      "codename": "checkers",
+      "package": "com.amazon.checkers.android.os",
+      "primaryModel": "H23K37",
+      "models": [
+        "H23K37",
+        "AEOCH"
+      ],
+      "osFamily": "Fire OS 6",
+      "jailbreakId": "techo5_checkers",
+      "defaultStatus": "unknown",
+      "notes": "Micro-USB unlock via amonet-checkers v2.0.1. Build 8848 ships a patched 2026-04-15 bootloader."
+    },
+    "show5_gen2": {
+      "id": "show5_gen2",
+      "name": "Echo Show 5 Gen 2 (2021)",
+      "codename": "cronos",
+      "package": "com.amazon.cronos.android.os",
+      "primaryModel": "C76N8S",
+      "models": [
+        "C76N8S",
+        "AEOCN"
+      ],
+      "osFamily": "Fire OS 6",
+      "jailbreakId": "firebreak_cronos",
+      "defaultStatus": "unknown",
+      "notes": "Micro-USB unlock via firebreak / amonet-cronos v2.0.2. Build 8848 is explicitly patched/refused."
+    },
+    "show5_gen3": {
+      "id": "show5_gen3",
+      "name": "Echo Show 5 Gen 3 (2023)",
+      "codename": "hypnos",
+      "package": "com.amazon.hypnos.kepler.os",
+      "primaryModel": "H97N6S",
+      "models": [
+        "H97N6S",
+        "AEOHP"
+      ],
+      "osFamily": "Vega OS",
+      "jailbreakId": null,
+      "defaultStatus": "unknown",
+      "notes": "Runs Vega OS. No known public exploit or jailbreak."
+    },
+    "show8_gen1": {
+      "id": "show8_gen1",
+      "name": "Echo Show 8 Gen 1 (2019)",
+      "codename": "crown",
+      "package": "com.amazon.crown.android.os",
+      "primaryModel": "C7H6N3",
+      "models": [
+        "C7H6N3",
+        "AEOCW"
+      ],
+      "osFamily": "Fire OS 6",
+      "jailbreakId": "techo5_crown",
+      "defaultStatus": "unknown",
+      "notes": "Micro-USB unlock via amonet-crown v2.0.1 up to build 8151; builds 8848+ ship patched 2026-04-15 bootloader."
+    },
+    "show8_gen2": {
+      "id": "show8_gen2",
+      "name": "Echo Show 8 Gen 2 (2021)",
+      "codename": "athena",
+      "package": "com.amazon.athena.android.os",
+      "primaryModel": "A8H3N2",
+      "models": [
+        "A8H3N2",
+        "AEOAT"
+      ],
+      "osFamily": "Fire OS 7",
+      "jailbreakId": "techo5_athena",
+      "defaultStatus": "unknown",
+      "notes": "Unlocked via saiyaku-athena. Only specific Fire OS 7 builds are confirmed working."
+    },
+    "show8_gen3": {
+      "id": "show8_gen3",
+      "name": "Echo Show 8 Gen 3 (2023)",
+      "codename": "rhodes",
+      "package": "com.amazon.rhodes.android.os",
+      "primaryModel": "R85SD6",
+      "models": [
+        "R85SD6",
+        "AEORH"
+      ],
+      "osFamily": "Fire OS 7",
+      "jailbreakId": null,
+      "defaultStatus": "unknown",
+      "notes": "No known public exploit yet."
+    },
+    "show8_gen4": {
+      "id": "show8_gen4",
+      "name": "Echo Show 8 Gen 4 (2025)",
+      "codename": "madeleine",
+      "package": "com.amazon.madeleine.kepler.os",
+      "primaryModel": "MD6NE4",
+      "models": [
+        "MD6NE4",
+        "AEOMD"
+      ],
+      "osFamily": "Vega OS",
+      "jailbreakId": null,
+      "defaultStatus": "unknown",
+      "notes": "Runs Vega OS. No known public exploit or jailbreak."
+    },
+    "show10_gen3": {
+      "id": "show10_gen3",
+      "name": "Echo Show 10 Gen 3 (2021)",
+      "codename": "theia",
+      "package": "com.amazon.theia.android.os",
+      "primaryModel": "T4E4AT",
+      "models": [
+        "T4E4AT",
+        "AEOTA"
+      ],
+      "osFamily": "Fire OS 7",
+      "jailbreakId": null,
+      "defaultStatus": "unknown",
+      "notes": "No known public exploit yet."
+    },
+    "show11": {
+      "id": "show11",
+      "name": "Echo Show 11 Gen 1 (2025)",
+      "codename": "electra",
+      "package": "com.amazon.electra.kepler.os",
+      "primaryModel": "E78T24",
+      "models": [
+        "E78T24",
+        "AEOEL"
+      ],
+      "osFamily": "Vega OS",
+      "jailbreakId": null,
+      "defaultStatus": "unknown",
+      "notes": "Runs Vega OS. No known public exploit or jailbreak."
+    },
+    "show15_gen1": {
+      "id": "show15_gen1",
+      "name": "Echo Show 15 Gen 1 (2021)",
+      "codename": "hoya",
+      "package": "com.amazon.hoya.android.os",
+      "primaryModel": "H6Y2A5",
+      "models": [
+        "H6Y2A5",
+        "AEOHY"
+      ],
+      "osFamily": "Fire OS 7",
+      "jailbreakId": null,
+      "defaultStatus": "unknown",
+      "notes": "No known public exploit yet."
+    },
+    "show15_gen2": {
+      "id": "show15_gen2",
+      "name": "Echo Show 15 Gen 2 (2024)",
+      "codename": "cypress",
+      "package": "com.amazon.cypress.android.os",
+      "primaryModel": "CP38RE",
+      "models": [
+        "CP38RE",
+        "AEOCY"
+      ],
+      "osFamily": "Fire OS 7",
+      "jailbreakId": null,
+      "defaultStatus": "unknown",
+      "notes": "No known public exploit yet."
+    },
+    "show21": {
+      "id": "show21",
+      "name": "Echo Show 21 (2024)",
+      "codename": "sycamore",
+      "package": "com.amazon.sycamore.android.os",
+      "primaryModel": "SY7323",
+      "models": [
+        "SY7323",
+        "AEOSY"
+      ],
+      "osFamily": "Fire OS 7",
+      "jailbreakId": null,
+      "defaultStatus": "unknown",
+      "notes": "No known public exploit yet."
+    },
+    "plus1": {
+      "id": "plus1",
+      "name": "Echo Plus Gen 1 (2017)",
+      "codename": "sonar",
+      "package": "com.amazon.sonar.android.os",
+      "primaryModel": "ZE39KL",
+      "models": [
+        "ZE39KL",
+        "AEOSN"
+      ],
+      "osFamily": "Fire OS 5",
+      "jailbreakId": null,
+      "defaultStatus": "unknown",
+      "notes": "No known public exploit yet."
+    },
+    "plus2": {
+      "id": "plus2",
+      "name": "Echo Plus Gen 2 (2018)",
+      "codename": "lidar",
+      "package": "com.amazon.lidar.android.os",
+      "primaryModel": "L9D29R",
+      "models": [
+        "L9D29R",
+        "AEOLR"
+      ],
+      "osFamily": "Fire OS 6",
+      "jailbreakId": "echo_plus_2_unlock",
+      "defaultStatus": "experimental",
+      "notes": "Experimental BootROM unlock via soldered test points (stay away from 17V pad TM33)."
+    },
+    "spot": {
+      "id": "spot",
+      "name": "Echo Spot Gen 1 (2017)",
+      "codename": "rook",
+      "package": "com.amazon.rook.android.os",
+      "primaryModel": "VN94DQ",
+      "models": [
+        "VN94DQ",
+        "AEORK"
+      ],
+      "osFamily": "Fire OS 5",
+      "jailbreakId": "firebreak_rook",
+      "defaultStatus": "unknown",
+      "notes": "Unlocked via firebreak / amonet-rook (Fire OS 5)."
+    },
+    "spot_gen2": {
+      "id": "spot_gen2",
+      "name": "Echo Spot Gen 2 (2024)",
+      "codename": "baklava",
+      "package": "com.amazon.baklava.kepler.os",
+      "primaryModel": "BV84J9",
+      "models": [
+        "BV84J9",
+        "AEOBL"
+      ],
+      "osFamily": "Vega OS",
+      "jailbreakId": null,
+      "defaultStatus": "unknown",
+      "notes": "Runs Vega OS. No known public exploit or jailbreak."
+    },
+    "input": {
+      "id": "input",
+      "name": "Echo Input (2018)",
+      "codename": "cupcake",
+      "package": "com.amazon.cupcake.android.os",
+      "primaryModel": "C1125P",
+      "models": [
+        "C1125P",
+        "AEOCK"
+      ],
+      "osFamily": "Fire OS 6",
+      "jailbreakId": "firebreak_cupcake",
+      "defaultStatus": "unknown",
+      "notes": "Micro-USB BootROM unlock via firebreak / kamakiri-cupcake."
+    },
+    "input_portable": {
+      "id": "input_portable",
+      "name": "Echo Input Portable (2019)",
+      "codename": "cupcake_portable",
+      "package": null,
+      "primaryModel": "RA73E6",
+      "models": [
+        "RA73E6"
+      ],
+      "osFamily": "Fire OS 6",
+      "jailbreakId": null,
+      "defaultStatus": "unknown",
+      "notes": "Shares Echo Input codename (cupcake) in catalog, but has never been tested or confirmed."
+    },
+    "link": {
+      "id": "link",
+      "name": "Echo Link (2018)",
+      "codename": "sapphire",
+      "package": "com.amazon.sapphire.android.os",
+      "primaryModel": "SXP16E",
+      "models": [
+        "SXP16E",
+        "AEOSP"
+      ],
+      "osFamily": "Fire OS 6",
+      "jailbreakId": "firebreak_sapphire",
+      "defaultStatus": "unknown",
+      "notes": "Internal micro-USB BootROM unlock via firebreak / kamakiri-sapphire."
+    },
+    "link_amp": {
+      "id": "link_amp",
+      "name": "Echo Link Amp (2019)",
+      "codename": "kyanite",
+      "package": "com.amazon.kyanite.android.os",
+      "primaryModel": "AEOKY",
+      "models": [
+        "AEOKY",
+        "K9Y29E"
+      ],
+      "osFamily": "Fire OS 6",
+      "jailbreakId": null,
+      "defaultStatus": "unknown",
+      "notes": "Uses its own LK and TEE (different from Echo Link); kamakiri-sapphire is not for Link Amp."
+    },
+    "pop": {
+      "id": "pop",
+      "name": "Echo Pop Gen 1 (2023)",
+      "codename": "churro",
+      "package": "com.amazon.churro.android.os",
+      "primaryModel": "C2H4R9",
+      "models": [
+        "C2H4R9",
+        "AEOCO"
+      ],
+      "osFamily": "Fire OS 6",
+      "jailbreakId": "techo5_churro",
+      "defaultStatus": "experimental",
+      "notes": "Experimental USB-pad install via TECHO5 Dot; updated builds require --flash-boot and Macronix flash chips are unsupported."
+    },
+    "flex": {
+      "id": "flex",
+      "name": "Echo Flex (2019)",
+      "codename": "croissant",
+      "package": "com.amazon.croissant.android.os",
+      "primaryModel": "C77A68",
+      "models": [
+        "C77A68",
+        "AEOCR"
+      ],
+      "osFamily": "Fire OS 6",
+      "jailbreakId": null,
+      "defaultStatus": "unknown",
+      "notes": "No known public exploit yet."
+    },
+    "studio": {
+      "id": "studio",
+      "name": "Echo Studio Gen 1 (2019/2022)",
+      "codename": "octave",
+      "package": "com.amazon.octave.android.os",
+      "primaryModel": "O2T2V3",
+      "models": [
+        "O2T2V3",
+        "AEOOT"
+      ],
+      "osFamily": "Fire OS 6",
+      "jailbreakId": null,
+      "defaultStatus": "unknown",
+      "notes": "No known public exploit yet."
+    },
+    "studio_gen2": {
+      "id": "studio_gen2",
+      "name": "Echo Studio Gen 2 (2025)",
+      "codename": "persimmon",
+      "package": "com.amazon.persimmon.kepler.os",
+      "primaryModel": "P8Z7MN",
+      "models": [
+        "P8Z7MN",
+        "AEOPS"
+      ],
+      "osFamily": "Vega OS",
+      "jailbreakId": null,
+      "defaultStatus": "unknown",
+      "notes": "Runs Vega OS. No known public exploit or jailbreak."
+    },
+    "sub": {
+      "id": "sub",
+      "name": "Echo Sub (2018)",
+      "codename": "pablo",
+      "package": "com.amazon.pablo.android.os",
+      "primaryModel": "AEOPB",
+      "models": [
+        "AEOPB"
+      ],
+      "osFamily": "Fire OS 6",
+      "jailbreakId": null,
+      "defaultStatus": "unknown",
+      "notes": "No known public exploit yet."
+    },
+    "hub": {
+      "id": "hub",
+      "name": "Echo Hub Gen 1 (2024)",
+      "codename": "galileo",
+      "package": "com.amazon.galileo.kepler.os",
+      "primaryModel": "G6A87E",
+      "models": [
+        "G6A87E",
+        "AEOGL"
+      ],
+      "osFamily": "Vega OS",
+      "jailbreakId": null,
+      "defaultStatus": "unknown",
+      "notes": "Runs Vega OS. No known public exploit or jailbreak."
+    },
+    "time": {
+      "id": "time",
+      "name": "Echo Time (2026)",
+      "codename": "brioche",
+      "package": "com.amazon.brioche.kepler.os",
+      "primaryModel": "AEOBO",
+      "models": [
+        "AEOBO"
+      ],
+      "osFamily": "Vega OS",
+      "jailbreakId": null,
+      "defaultStatus": "unknown",
+      "notes": "Runs Vega OS. No known public exploit or jailbreak."
+    }
+  }
+}

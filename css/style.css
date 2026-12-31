@@ -1,0 +1,148 @@
+body {
+  background-color: rgb(21, 21, 21);
+  font-family: "Roboto", sans-serif;
+  user-select: none;
+}
+
+select::picker-icon {
+  display: none;
+}
+
+header {
+  position: absolute;
+  top: 5%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.top-text {
+  color: rgb(119, 119, 119);
+  letter-spacing: 2px;
+  font-weight: 350;
+}
+
+.flex-wrapper {
+  display: flex;
+  flex-direction: column;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  gap: 19px;
+  width: 320px;
+  max-width: calc(100vw - 40px);
+}
+
+.input-wrapper {
+  position: relative;
+  text-align: center;
+  width: 100%;
+}
+
+input {
+  text-align: center;
+  border: none;
+  outline: none;
+  background: transparent;
+  background-color: rgb(54, 54, 54);
+  padding-bottom: 1vh;
+  color: rgb(186, 186, 186);
+  opacity: 0.6;
+  padding-top: 1vh;
+  border-radius: 5px;
+  font-size: 25px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+input::selection {
+  background: transparent;
+}
+
+h2 {
+  color: rgb(195, 195, 195);
+  position: relative;
+  top: 1vh;
+}
+
+button {
+  text-align: center;
+  border: none;
+  outline: none;
+  background: transparent;
+  cursor: pointer;
+  font-family: "Roboto", sans-serif;
+  font-weight: 500;
+}
+
+.button-check {
+  background: rgb(105, 105, 105);
+  padding-top: 1vh;
+  padding-bottom: 1vh;
+  border-radius: 5px;
+  color: rgb(202, 202, 202);
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.button-check:hover {
+  opacity: 0.65;
+}
+
+select {
+  border: none;
+  outline: none;
+  background: transparent;
+  background-color: rgb(66, 66, 66);
+  color: rgb(148, 146, 145);
+  padding-top: 1vh;
+  padding-bottom: 1vh;
+  border-radius: 5px;
+  font-family: "Roboto", sans-serif;
+  text-align: center;
+  font-weight: 400;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+select,
+select::picker(select) {
+  appearance: base-select;
+}
+
+select::picker(select) {
+  position-area: bottom;
+  position-try-fallbacks: none;
+  background-color: rgb(27, 27, 27);
+  color: rgb(54, 54, 54);
+  border-radius: 5px;
+  scrollbar-width: none;
+}
+
+select option:hover {
+  background-color: #414141;
+  color: rgb(123, 123, 123);
+}
+
+select option:focus {
+  outline: none;
+}
+
+#result {
+  width: 100%;
+  min-width: 0;
+  box-sizing: border-box;
+  overflow-wrap: anywhere;
+}
+
+#result:empty {
+  display: none;
+}
+
+#result h2 {
+  line-height: 1.4;
+}
+
+#result p {
+  line-height: 1.5;
+}

@@ -1,0 +1,34 @@
+name: Update Echo Database
+
+on:
+  schedule:
+    - cron: "0 6 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-database:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Update JSON databases from upstream sources
+        run: python3 scripts/update_db.py
+
+      - name: Commit updated database files
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          if ! git diff --quiet data/; then
+            git add data/devices.json data/firmware.json data/jailbreaks.json
+            git commit -m "chore(db): update Echo firmware and device database"
+            git push
+          fi

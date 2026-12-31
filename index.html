@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>IsMyAlexaPatched</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <script src="js/script.js" defer></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Anton&family=Montserrat:wght@100..900&family=Poppins&family=Rajdhani:wght@300..700&family=Roboto:wght@100..900&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <header>
+      <h1 class="top-text">IsMyAlexaPatched</h1>
+    </header>
+    <div class="flex-wrapper">
+      <div class="input-wrapper">
+        <h2>Alexa Model Number</h2>
+        <input type="text" id="model" placeholder="RS03QR" />
+      </div>
+      <div class="input-wrapper">
+        <h2>Alexa Firmware</h2>
+        <input type="text" id="firmware" placeholder="6574.1" />
+      </div>
+      <select name="gen" id="gens" required>
+        <option value="" disabled selected>Select your device</option>
+        <optgroup label="Echo Dot">
+          <option value="dot2">Echo Dot Gen 2 (RS03QR)</option>
+          <option value="dot3_2018">Echo Dot Gen 3 – 2018 (D9N29T)</option>
+          <option value="dot3_2019">Echo Dot Gen 3 – 2019 (C78MP8)</option>
+          <option value="dot3_clock">Echo Dot Gen 3 Clock (36EBT3)</option>
+          <option value="dot4">Echo Dot Gen 4 (B7W64E)</option>
+          <option value="dot4_clock">Echo Dot Gen 4 Clock (B7W644)</option>
+          <option value="dot5">Echo Dot Gen 5 (C2N6L4)</option>
+          <option value="dot5_clock">Echo Dot Gen 5 Clock (C4E8S3)</option>
+          <option value="dot_max">Echo Dot Max Gen 1 (MA49CA)</option>
+        </optgroup>
+        <optgroup label="Echo">
+          <option value="echo1">Echo Gen 1 – 2015/2016 (SK705DI)</option>
+          <option value="echo2">Echo Gen 2 (XC56PY)</option>
+          <option value="echo3">Echo Gen 3 (R9P2A5)</option>
+          <option value="echo4">Echo Gen 4 (L4S3RE)</option>
+        </optgroup>
+        <optgroup label="Echo Show">
+          <option value="show1">Echo Show Gen 1 (MW46WB)</option>
+          <option value="show2">Echo Show Gen 2 (DW84JL)</option>
+          <option value="show5_gen1">Echo Show 5 Gen 1 (H23K37)</option>
+          <option value="show5_gen2">Echo Show 5 Gen 2 (C76N8S)</option>
+          <option value="show5_gen3">Echo Show 5 Gen 3 (H97N6S)</option>
+          <option value="show8_gen1">Echo Show 8 Gen 1 (C7H6N3)</option>
+          <option value="show8_gen2">Echo Show 8 Gen 2 (A8H3N2)</option>
+          <option value="show8_gen3">Echo Show 8 Gen 3 (R85SD6)</option>
+          <option value="show8_gen4">Echo Show 8 Gen 4 (MD6NE4)</option>
+          <option value="show10_gen3">Echo Show 10 Gen 3 (T4E4AT)</option>
+          <option value="show11">Echo Show 11 Gen 1 (E78T24)</option>
+          <option value="show15_gen1">Echo Show 15 Gen 1 (H6Y2A5)</option>
+          <option value="show15_gen2">Echo Show 15 Gen 2 (CP38RE)</option>
+          <option value="show21">Echo Show 21 (SY7323)</option>
+        </optgroup>
+        <optgroup label="Other Echo Devices">
+          <option value="plus1">Echo Plus Gen 1 (ZE39KL)</option>
+          <option value="plus2">Echo Plus Gen 2 (L9D29R)</option>
+          <option value="spot">Echo Spot Gen 1 (VN94DQ)</option>
+          <option value="spot_gen2">Echo Spot Gen 2 (BV84J9)</option>
+          <option value="input">Echo Input (C1125P)</option>
+          <option value="input_portable">Echo Input Portable (RA73E6)</option>
+          <option value="link">Echo Link (SXP16E)</option>
+          <option value="link_amp">Echo Link Amp (AEOKY)</option>
+          <option value="pop">Echo Pop Gen 1 (C2H4R9)</option>
+          <option value="flex">Echo Flex (C77A68)</option>
+          <option value="studio">Echo Studio Gen 1 (O2T2V3)</option>
+          <option value="studio_gen2">Echo Studio Gen 2 (P8Z7MN)</option>
+          <option value="sub">Echo Sub (AEOPB)</option>
+          <option value="hub">Echo Hub Gen 1 (G6A87E)</option>
+          <option value="time">Echo Time (AEOBO)</option>
+        </optgroup>
+      </select>
+      <button class="button-check" id="check">Check</button>
+      <div id="result" aria-live="polite"></div>
+    </div>
+  </body>
+</html>
